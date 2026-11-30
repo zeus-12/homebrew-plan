@@ -1,7 +1,7 @@
 cask "plan" do
   # version and sha256 are rewritten by the release workflow in zeus-12/plan.
-  version "0.6.3"
-  sha256 "0fa748f1eea66a9e6bd54811de486c657167a2063f95a5a161fa9fe5e360ddd7"
+  version "0.6.4"
+  sha256 "8de6306dd4027ed9dd4ded0b894a0fd05a2477bdd320d070c8cda95be5e16744"
 
   url "https://github.com/zeus-12/plan/releases/download/v#{version}/Plan-#{version}-arm64.dmg"
   name "Plan"
